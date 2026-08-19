@@ -1,3 +1,5 @@
+
+
 # AI Web Page Analyzer | Monorepo
 
 Develop by [@chrisciokler](https://chris.ciokler.com)
@@ -6,7 +8,7 @@ Develop by [@chrisciokler](https://chris.ciokler.com)
 
 ## App folder
 
-Contains de app client build with Next.js
+Contains the app client build with Next.js
 
 ## Backend folder
 
